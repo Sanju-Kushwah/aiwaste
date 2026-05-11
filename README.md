@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Smart Waste Management System
 
 This project is a comprehensive full-stack prototype for an AI-based smart waste management system specifically designed for Bhopal city. It includes advanced features for waste classification, photo documentation, and city-specific analytics.
@@ -116,3 +117,6 @@ This project is a comprehensive full-stack prototype for an AI-based smart waste
 - `icon`: Emoji or icon identifier
 - `recyclable`: Boolean
 - `hazardous`: Boolean
+=======
+
+>>>>>>> d245e4ed40308be82f59f78cd2ef8d62f73576cc
