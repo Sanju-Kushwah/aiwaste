@@ -1,0 +1,4 @@
+- Verify that this project is a full-stack application with frontend and backend.
+- Ensure the workspace contains root package.json, frontend, and backend directories.
+- Confirm the project can run with `npm install` and `npm run dev`.
+- Keep instructions current in README.md.

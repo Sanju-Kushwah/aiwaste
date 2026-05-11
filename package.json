@@ -1,0 +1,16 @@
+{
+  "name": "ai-smart-waste-management",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "dev": "concurrently \"npm --workspace backend run dev\" \"npm --workspace frontend run dev -- --host\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
